@@ -266,6 +266,39 @@ h3 {
   text-decoration: none;
 }
 
+/* Hero with background image (home page) */
+.hero-image {
+  color: #ffffff;
+  border-bottom: none;
+  background:
+    linear-gradient(rgba(15, 20, 25, 0.55), rgba(15, 20, 25, 0.55)),
+    url("../assets/home-background.jpg") center / cover no-repeat;
+}
+
+.hero-image .label,
+.hero-image .tagline {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.hero-image .button.primary {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #1f2328;
+}
+
+.hero-image .button.primary:hover {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.hero-image .button.secondary {
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.hero-image .button.secondary:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
 /* Page header (sub pages) ------------------------------------------------ */
 
 .page-header {
