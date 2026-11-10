@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Map of the Port of Hamburg – Theresa Wein</title>
+  <meta name="description" content="An overview map of the Port of Hamburg and its terminals along the Elbe River.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Theresa Wein</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="studies.html">Current Studies</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="label"><a href="projects.html">&larr; Projects</a></p>
+        <h1>Map of the Port of Hamburg</h1>
+        <p>Cartography and Geocommunication, Individual Project, January 2026</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="label">About the project</p>
+        <p class="lead">
+          The Port of Hamburg is one of Germany's most important ports. Located
+          on the Elbe River, it handles freight and passengers that travel via
+          the North Sea to destinations all over the world. The port has
+          different terminals for different kinds of freight, which are spread
+          along the river throughout the city. As part of a cartography project,
+          I created this map to give an overview of the port and the city.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="label">Map</p>
+        <h2>Hafen Hamburg</h2>
+        <figure class="project-figure">
+          <a href="assets/hamburg-map.pdf" target="_blank" rel="noopener">
+            <img src="assets/hamburg-map.jpg" width="2400" height="1697"
+                 alt="Map of the Port of Hamburg showing the Elbe River and harbour basins, with container, bulk cargo, multi-purpose and passenger terminals in different colours, motorways and railways, and a bar chart of ship arrivals in 2024.">
+          </a>
+          <figcaption>
+            Port terminals in Hamburg by type (container, bulk cargo,
+            multi-purpose and passenger), with a chart of ship arrivals in 2024.
+            Sources: EuroGeographics, GeoPortal Stadt Hamburg (ATKIS, ALKIS),
+            Hafen Hamburg, Statistisches Bundesamt.
+          </figcaption>
+        </figure>
+        <div class="button-row">
+          <a class="button primary" href="assets/hamburg-map.pdf" target="_blank" rel="noopener">View full map (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; <span id="year"></span> Theresa Wein</span>
+      <ul class="footer-links">
+        <li><a href="mailto:theresa.wein@stud.plus.ac.at">theresa.wein@stud.plus.ac.at</a></li>
+        <!-- TODO: replace # with your LinkedIn profile URL -->
+        <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

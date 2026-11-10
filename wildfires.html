@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>California Wildfires Recreation Tool – Theresa Wein</title>
+  <meta name="description" content="A web tool and paper map showing wildfire-affected areas in California's national forests.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Theresa Wein</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="studies.html">Current Studies</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="label"><a href="projects.html">&larr; Projects</a></p>
+        <h1>California Wildfires Recreation Tool</h1>
+        <p>Cartographic Design and Geomedia, Group Project, January 2026</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="label">About the project</p>
+        <p class="lead">
+          In recent years, wildfires have posed an increasing threat to
+          California's nature. Several massive wildfires have destroyed large
+          areas of national forest. Proper planning is crucial for starting
+          restoration processes in these affected areas. Therefore, two of my
+          colleagues and I created a tool and a paper map that present
+          information on wildfire-affected areas, as well as interactive
+          features that help with planning fieldwork. The tool was built with
+          Esri's ArcGIS Experience Builder and is aimed at users such as
+          rangers working for the U.S. Forest Service in California. It allows
+          users to view affected areas, measure their size and navigate to them.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="label">Paper map</p>
+        <h2>Rising flames: Wildfires and California National Forests</h2>
+        <figure class="project-figure">
+          <a href="assets/wildfires-map.pdf" target="_blank" rel="noopener">
+            <img src="assets/wildfires-map.jpg" width="2400" height="1696"
+                 alt="Map of California's national forests with wildfire-affected areas from 2020 to 2025, close-ups of the three largest fires (August Complex, Dixie and Creek) and Sentinel-2 before-and-after images.">
+          </a>
+          <figcaption>
+            Wildfire-affected areas in California's national forests (2020–2025),
+            with close-ups and Sentinel-2 false-color before/after images of the
+            three largest fires. Sources: California State Geoportal, U.S. Forest
+            Service, Copernicus Browser.
+          </figcaption>
+        </figure>
+        <div class="button-row">
+          <a class="button primary" href="assets/wildfires-map.pdf" target="_blank" rel="noopener">View full map (PDF)</a>
+          <a class="button primary" href="https://www.arcgis.com/sharing/rest/oauth2/authorize?client_id=experienceBuilder&amp;response_type=code&amp;expiration=20160&amp;redirect_uri=https%3A%2F%2Fexperience.arcgis.com%2Fcdn%2F3913%2Fjimu-core%2Foauth-callback.html&amp;state=%7B%22id%22%3A%224b4fca40-dcf3-11f1-962a-95e7a53b2551%22%7D&amp;locale=de&amp;style=&amp;code_challenge_method=S256&amp;code_challenge=SZ2mrIUQDg-9pvOYPR2NbUCBTHzVjhio1CBNBsmFDPQ&amp;showSignupOption=true&amp;signupType=esri&amp;hideCancel=false&amp;force_login=false" target="_blank" rel="noopener">Open web application</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; <span id="year"></span> Theresa Wein</span>
+      <ul class="footer-links">
+        <li><a href="mailto:theresa.wein@stud.plus.ac.at">theresa.wein@stud.plus.ac.at</a></li>
+        <!-- TODO: replace # with your LinkedIn profile URL -->
+        <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

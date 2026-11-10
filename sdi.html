@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SDI: Parcel Desirability Analysis in Slovenia – Theresa Wein</title>
+  <meta name="description" content="A tool that helps non-experts compare land parcels in Slovenia by price, terrain, accessibility and weather.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Theresa Wein</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="studies.html">Current Studies</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="label"><a href="projects.html">&larr; Projects</a></p>
+        <h1>SDI: Parcel Desirability Analysis in Slovenia</h1>
+        <p>SDI Services Implementation, Group Project, June 2026</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="label">About the project</p>
+        <p class="lead">
+          The real estate market can be difficult to understand, especially for
+          non-experts. Besides the price, many other factors can influence how
+          desirable a parcel is to an individual, for example the slope, the
+          aspect and how easily train stations, schools or hospitals can be
+          reached. Therefore, some colleagues and I developed a tool that brings
+          all of this information together in a clear and comprehensive way.
+          Users can explore all parcels in Slovenia to retrieve basic
+          information such as price and size, view the calculated distance to
+          the nearest school or train station, visualize slope and aspect, and
+          check weather conditions. Results can be exported as a PDF to make it
+          easier to compare different parcels.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="label">The tool</p>
+        <h2>Parcel Desirability in Slovenia</h2>
+        <figure class="project-figure">
+          <a href="assets/sdi-tool.jpg" target="_blank" rel="noopener">
+            <img src="assets/sdi-tool.jpg" width="1386" height="769"
+                 alt="Screenshot of the Parcel Desirability in Slovenia web tool: a list of map layers on the left, a cadastral parcel map in the centre with one parcel selected, and a parcel analysis panel on the right showing area, land use, nearby schools, healthcare and train stations, and the estimated value.">
+          </a>
+          <figcaption>
+            Parcel analysis view: after selecting a parcel, the tool shows its
+            area, land use, nearby schools, healthcare facilities and train
+            stations, and an estimate of its value.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; <span id="year"></span> Theresa Wein</span>
+      <ul class="footer-links">
+        <li><a href="mailto:theresa.wein@stud.plus.ac.at">theresa.wein@stud.plus.ac.at</a></li>
+        <!-- TODO: replace # with your LinkedIn profile URL -->
+        <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
