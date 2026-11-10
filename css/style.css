@@ -336,6 +336,17 @@ h3 {
   max-width: 44rem;
 }
 
+/* Internship entries */
+.internship .place {
+  color: var(--text-muted);
+  font-style: italic;
+  margin: -0.75rem 0 1.5rem;
+}
+
+.internship h3 {
+  margin-top: 2rem;
+}
+
 /* Grid of cards ---------------------------------------------------------- */
 
 .grid {
