@@ -406,16 +406,16 @@ a.card:hover {
   border-left: 2px solid var(--border);
 }
 
-.timeline li {
+.timeline > li {
   position: relative;
   padding: 0 0 2.25rem 1.75rem;
 }
 
-.timeline li:last-child {
+.timeline > li:last-child {
   padding-bottom: 0;
 }
 
-.timeline li::before {
+.timeline > li::before {
   content: "";
   position: absolute;
   left: -7px;
